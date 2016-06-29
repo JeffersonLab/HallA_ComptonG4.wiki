@@ -8,7 +8,7 @@ In GDML, the color is added to the logical volume definition itself by adding th
 <auxiliary auxtype="Color" auxvalue="#RRGGBBAA" />
 ```
 
-where the letter pairs **RR**, **GG**, **BB* and *AA* correspond to a two letter hex code (00-FF) corresponding to Red, Green, Blue and Alpha values, respectively.  Ex:  #AA000077 will color the volume red with about 50% opacity (~50% translucent).
+where the letter pairs **RR**, **GG**, **BB** and *AA* correspond to a two letter hex code (00-FF) corresponding to Red, Green, Blue and Alpha values, respectively.  Ex:  #AA000077 will color the volume red with about 50% opacity (~50% translucent).
 
 Remember, this goes inside a logical volume definition **only**.  For example:
 
